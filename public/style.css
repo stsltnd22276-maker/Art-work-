@@ -1,0 +1,66 @@
+/* Styles for advanced search interface */
+
+/* Container for the advanced search interface */
+.advanced-search {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+/* Filter panel styles */
+.filter-panel {
+    margin-bottom: 15px;
+}
+
+.filter-panel h3 {
+    cursor: pointer;
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.filter-options {
+    display: none;
+    padding: 10px;
+    border-top: 1px solid #ccc;
+}
+
+/* Collapsible sections */
+.collapsible {
+    margin: 10px 0;
+}
+
+.collapsible.expanded .filter-options {
+    display: block;
+}
+
+/* Date picker styles */
+.date-picker {
+    margin-top: 10px;
+    border: 1px solid #007bff;
+    border-radius: 4px;
+    padding: 5px;
+    width: 100%;
+}
+
+/* Search results display */
+.search-results {
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: #ffffff;
+}
+
+.search-results h4 {
+    margin: 10px 0;
+}
+
+.search-results .result-item {
+    padding: 5px;
+    border-bottom: 1px solid #eee;
+}
